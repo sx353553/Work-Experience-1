@@ -746,6 +746,31 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1024px) {
+  .hero-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-media {
+    width: 100%;
+    order: -1;
+  }
+
+  .hero-image {
+    aspect-ratio: 16 / 9;
+  }
+
+  .site-header--home .container {
+    flex-wrap: wrap;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    gap: 8px 0;
+  }
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -767,6 +792,10 @@ img {
 
   .feature-row--reverse .feature-media {
     order: 0;
+  }
+
+  .playbook-grid {
+    grid-template-columns: 1fr;
   }
 
   .card-grid {
